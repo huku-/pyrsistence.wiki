@@ -85,8 +85,8 @@ Q: **Why not use no-SQL software?**
 
 A: Indeed, key-value stores are a good option for implementing dictionaries.
 Unfortunately most no-SQL solutions require server software to be set up.
-Additionally these implementations are optimized and scale well on networks with
-several nodes (they are products of the cloud-era after all). Others are
+Additionally these implementations are optimized for and scale well on networks
+with several nodes (they are products of the cloud-era after all). Others are
 commercial and cost a lot. Ah... and [Hadoop](http://hadoop.apache.org/) is
 developed in Java.
 
