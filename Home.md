@@ -91,6 +91,16 @@ commercial and cost a lot. Ah... and [Hadoop](http://hadoop.apache.org/) is
 developed in Java.
 
 
+Q: **What about [shelve](https://docs.python.org/2/library/shelve.html),
+[bsddb](https://docs.python.org/2/library/bsddb.html),
+[dbhash](https://docs.python.org/2/library/dbhash.html),
+[dbm](https://docs.python.org/2/library/dbm.html),
+[dumpdbm](https://docs.python.org/2/library/dumbdbm.html) and
+[gdbm](https://docs.python.org/2/library/gdbm.html)?**
+
+A: They are all DBM-based and thus very slow. Will soon publish some benchmarks.
+
+
 Q: **Is there any similar software?**
 
 A: Yes! The only alternative I can think of is [GraphChi](https://github.com/GraphChi/graphchi-cpp),
@@ -98,6 +108,4 @@ however, I'd be glad to hear about others. Unfortunately, even though the latest
 version of GraphChi allows a graph to be dynamically modified, it requires an
 initial graph description file for the input graph e.g. a CSV file. Additionally,
 the code is not optimized and definitely not clean.
-
-
 
