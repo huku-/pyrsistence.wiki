@@ -57,9 +57,9 @@ Q: **Why not use SQL? [SQLite](https://www.sqlite.org/) is simple and doesn't
 require server software!**
 
 A: SQL is optimal for relational problems. On the contrary, dictionaries, lists,
-trees etc cannot be efficiently modeled using SQL. For example, dictionaries can
-be implemented in SQL using unique indices and trees using recursive queries.
-For example, a dictionary can be represented in SQLite using the following:
+trees etc cannot be efficiently modeled using SQL. Dictionaries can be implemented
+in SQL using unique indices and trees using recursive queries. For example, a
+dictionary can be represented in SQLite using the following:
 
 ```sql
 CREATE TABLE IF NOT EXISTS dict (key BLOB, value BLOB);
